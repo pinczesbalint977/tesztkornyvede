@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Környezetmenedzsment</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+              <div class="hamburger" onclick="toggleMenu()">☰</div>
+              <ul class="menu" id="menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu1')">Környezetvédelmi engedélyek</a>
+                  <ul class="submenu" id="submenu1">
+                    <li><a href="#">Komplex engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kornyhat.html">Környezeti hatástanulmány</a></li>
+                      <li><a href="elozet.html">Előzetes hatásvizsgálat</a></li>
+                      <li><a href="egyseg.html">Egységes Környezethasználati Engedély (EKHE) és IPPC Engedély</a></li>
+                      <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="#">Hulladékgazdálkodási engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel</a></li>
+                      <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése</a></li>
+                      <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése</a></li>
+                      <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése</a></li>
+                      <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése</a></li>
+                      <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése</a></li>
+                      <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="femker.html">Fémkereskedelmi engedély</a></li>
+                    <li><a href="#">Egyéb engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="hullex.html">Hulladék export/import</a></li>
+                      <li><a href="telepe.html">Telepengedély</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#lev">Levegőtisztaságvédelmi engedélyek</a></li>
+                    <li><a href="index.html#viz">Vízjogi engedélyek </a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="kornymegb.html">Környezetvédelmi megbízott</a>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu2')">Környezetvédelmi bevallás</a>
+                  <ul class="submenu" id="submenu2">
+                    <li><a href="alapb.html">Alapbejelentések</a></li>
+                    <li><a href="hullbe.html">Hulladékbevallás</a></li>
+                    <li><a href="eprbe.html">EPR/DRS</a></li>
+                    <li><a href="index.html#felszini-vizes">Felszíni vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#levegotisztasag">Levegőtisztaság-védelem</a></li>
+                    <li><a href="index.html#vizkeszlet">Vízkészlet járulék</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu4')">ISO</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="iso.html">ISO</a></li>
+                    <li><a href="index.html#iso-szabvanyok">Fő ISO szabványok</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="munktuz.html" onclick="openSubmenu(event, 'submenu5')">Munkavédelem/Tűzvédelem</a>
+                  <ul class="submenu" id="submenu5">
+                    <li><a href="munktuz.html">Munkavédelem/Tűzvédelem</a></li>
+                    <li><a href="munkv.html">Munkavédelem</a></li>
+                    <li><a href="tuzv.html">Tűzvédelem</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#kornyezeti-meresek" onclick="openSubmenu(event, 'submenu3')">Környezeti mérések</a>
+                  <ul class="submenu" id="submenu3">
+                    <li><a href="index.html#levm">Levegőtisztaság-védelmi mérések</a></li>
+                    <li><a href="index.html#vizm">Vízvédelmi mérések</a></li>
+                    <li><a href="index.html#tajm">Talajvédelmi mérések</a></li>
+                    <li><a href="index.html#zajm">Zaj- és rezgésmérések</a></li>
+                    <li><a href="index.html#hullm">Hulladékgazdálkodási mérések</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#szaktanacsadas">Szaktanácsadás</a>
+                </li>
+                <li>
+                  <a href="index.html#egyebresz" onclick="openSubmenu(event, 'submenu4')">Egyéb</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv</a></li>
+                    <li><a href="index.html#hullnyilvp">Hulladéknyilvántartó program</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#contact">Kapcsolat</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="home">
+              <img src="pic/Logp_végleges-removebg-preview.png" alt="" class="logoimg">
+                <h1>Környezetmenedzsment</h1>
+                <img src="pic/Névtelen terv.png" class="img2" alt="">
+            </section>
+
+            <section class="textsec">
+              <h2>Hulladékbevallás</h2>
+              <p>
+                A HIR (Hulladékinformációs Rendszer) a hazai hulladékgazdálkodás központi adatszolgáltatási platformja, amely az OKIR (Országos Környezetvédelmi Információs Rendszer) részét képezi. 
+                A rendszer célja, hogy naprakész és átfogó képet adjon az országban keletkező, kezelt, szállított, illetve behozott és kivitt hulladékok mennyiségéről, fajtájáról és útjáról. 
+                A HIR az egyik legfontosabb eszköz a körforgásos gazdaság működésének nyomon követésére és az európai uniós jelentések elkészítésére.
+              </p>
+            
+              <h3>Kinek kell hulladékbevallást készítenie?</h3>
+              <p>
+                Rendszeres adatszolgáltatásra kötelezett telephelyenként a hulladék termelője (ebben az esetben nincs szükség hulladékgazdálkodási engedélyre) akkor, ha a keletkezett hulladék mennyisége meghaladja:
+              </p>
+              <ul>
+                <li>Veszélyes hulladékok esetében a 200 kg-ot</li>
+                <li>Nem veszélyes hulladékok esetében a 2000 kg-ot</li>
+                <li>Nem veszélyes építési-bontási hulladék esetén az 5000 kg-ot</li>
+              </ul>
+              <p>
+                A hulladék kereskedői és kezelői, azaz a hulladékgazdálkodási engedéllyel rendelkezők, minden esetben adatszolgáltatásra kötelezettek.
+                A rendszeres adatszolgáltatásra nem kötelezett hulladéktermelő a környezetvédelemért felelős miniszter által elrendelt, statisztikai kiválasztási módszerekkel történő adatfelméréskor eseti adatszolgáltatásra köteles, 
+                amelyet a részére megküldött adatlapok kitöltésével és visszaküldésével teljesít.
+              </p>
+            
+              <h3>Adatszolgáltatási határidők</h3>
+              <h4>Negyedéves adatszolgáltatás</h4>
+              <ul>
+                <li>Veszélyes hulladékokra vonatkozó hulladékgazdálkodási engedéllyel rendelkező társaságok esetében</li>
+                <li>Hulladékhasznosítóknak is szükséges negyedéves hulladékbevallások elkészítése</li>
+                <li>Tárgynegyedévet követő 30. nap</li>
+              </ul>
+            
+              <h4>Éves adatszolgáltatás</h4>
+              <p>
+                A nem veszélyes hulladékok esetében, valamint veszélyes hulladékok keletkezése/termelődése során szükséges. 
+                Az éves bevallásban nem lehet bevallani a hulladékgazdálkodási tevékenységgel érintett veszélyes hulladékokat (ezek csak a negyedéves bevallásokban szerepelnek).
+                Határidő: tárgyévet követő március 1-ig.
+              </p>
+            </section>
+
+
+
+        </main>
+        <footer>
+            <p>© 2025 Környezetmenedzsment | Minden jog fenntartva</p>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="app.js"></script>
+</html>

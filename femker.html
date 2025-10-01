@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Környezetmenedzsment</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+              <div class="hamburger" onclick="toggleMenu()">☰</div>
+              <ul class="menu" id="menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu1')">Környezetvédelmi engedélyek</a>
+                  <ul class="submenu" id="submenu1">
+                    <li><a href="#">Komplex engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kornyhat.html">Környezeti hatástanulmány</a></li>
+                      <li><a href="elozet.html">Előzetes hatásvizsgálat</a></li>
+                      <li><a href="egyseg.html">Egységes Környezethasználati Engedély (EKHE) és IPPC Engedély</a></li>
+                      <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="#">Hulladékgazdálkodási engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel</a></li>
+                      <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése</a></li>
+                      <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése</a></li>
+                      <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése</a></li>
+                      <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése</a></li>
+                      <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése</a></li>
+                      <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="femker.html">Fémkereskedelmi engedély</a></li>
+                    <li><a href="#">Egyéb engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="hullex.html">Hulladék export/import</a></li>
+                      <li><a href="telepe.html">Telepengedély</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#lev">Levegőtisztaságvédelmi engedélyek</a></li>
+                    <li><a href="index.html#viz">Vízjogi engedélyek </a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="kornymegb.html">Környezetvédelmi megbízott</a>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu2')">Környezetvédelmi bevallás</a>
+                  <ul class="submenu" id="submenu2">
+                    <li><a href="alapb.html">Alapbejelentések</a></li>
+                    <li><a href="hullbe.html">Hulladékbevallás</a></li>
+                    <li><a href="eprbe.html">EPR/DRS</a></li>
+                    <li><a href="index.html#felszini-vizes">Felszíni vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#levegotisztasag">Levegőtisztaság-védelem</a></li>
+                    <li><a href="index.html#vizkeszlet">Vízkészlet járulék</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu4')">ISO</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="iso.html">ISO</a></li>
+                    <li><a href="index.html#iso-szabvanyok">Fő ISO szabványok</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="munktuz.html" onclick="openSubmenu(event, 'submenu5')">Munkavédelem/Tűzvédelem</a>
+                  <ul class="submenu" id="submenu5">
+                    <li><a href="munktuz.html">Munkavédelem/Tűzvédelem</a></li>
+                    <li><a href="munkv.html">Munkavédelem</a></li>
+                    <li><a href="tuzv.html">Tűzvédelem</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#kornyezeti-meresek" onclick="openSubmenu(event, 'submenu3')">Környezeti mérések</a>
+                  <ul class="submenu" id="submenu3">
+                    <li><a href="index.html#levm">Levegőtisztaság-védelmi mérések</a></li>
+                    <li><a href="index.html#vizm">Vízvédelmi mérések</a></li>
+                    <li><a href="index.html#tajm">Talajvédelmi mérések</a></li>
+                    <li><a href="index.html#zajm">Zaj- és rezgésmérések</a></li>
+                    <li><a href="index.html#hullm">Hulladékgazdálkodási mérések</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#szaktanacsadas">Szaktanácsadás</a>
+                </li>
+                <li>
+                  <a href="index.html#egyebresz" onclick="openSubmenu(event, 'submenu4')">Egyéb</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv</a></li>
+                    <li><a href="index.html#hullnyilvp">Hulladéknyilvántartó program</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#contact">Kapcsolat</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="home">
+              <img src="pic/Logp_végleges-removebg-preview.png" alt="" class="logoimg">
+                <h1>Környezetmenedzsment</h1>
+                <img src="pic/Névtelen terv.png" class="img2" alt="">
+            </section>
+            <section class="textsec">
+              <h2>Fémkereskedelmi engedély</h2>
+              <p>
+                A Fémkereskedelmi engedély egy speciális engedély, amely a fémhulladékkal való kereskedésre vonatkozik Magyarországon.
+                Ez nem közvetlenül környezetvédelmi engedély, de szorosan kapcsolódik a hulladékgazdálkodáshoz, mivel a fémhulladékok
+                kezelésének és nyomon követésének célját szolgálja.
+              </p>
+            
+              <h3>Jogszabályi háttér</h3>
+              <p>
+                A fémkereskedelemről szóló 2013. évi CXL. törvény (Fémtv.) és a kapcsolódó kormányrendeletek
+                (pl. 443/2013. (XI. 27.) Korm. rendelet) szabályozzák ezt a tevékenységet. A célja a visszaélések visszaszorítása,
+                a jogtiszta fémkereskedelem biztosítása, és a fémhulladékok eredetének nyomon követhetősége.
+              </p>
+            
+              <h3>Engedélyköteles tevékenységek</h3>
+              <p>
+                Fémkereskedelmi engedély birtokában végezhető fémkereskedelmi engedélyköteles anyag Magyarország területén történt
+                felvásárlása, értékesítése, tárolása, raktározása, szállítása, fuvarozása és hasznosítása.
+              </p>
+            
+              <h4>Engedély nélkül végezhető példák</h4>
+              <ul>
+                <li>saját tulajdonú engedélyköteles anyag fémkereskedő részére történő értékesítése</li>
+                <li>jogszabályban meghatározott termékek visszavétele, visszaváltása újrahasználat, hasznosítás céljából</li>
+              </ul>
+            
+              <h3>Fémkereskedelmi engedélyköteles anyagok</h3>
+              <p>
+                Meghatározott fémek (pl. alumínium, réz, vas, ólom, nikkel, stb.) és ötvözeteik, kivéve a törvényben felsorolt kivételeket.
+                Ide tartozik továbbá több ipari és speciális fém is, mint például antimon, króm, titán vagy wolfram.
+              </p>
+            
+              <h3>Felismerésre alkalmas jellemzők</h3>
+              <p>
+                Bizonyos tárgyak és eszközök fémhulladékként történő értékesítése csak előzetes hatósági bejelentés és visszaigazolás után lehetséges:
+              </p>
+              <ul>
+                <li>csatornafedél, csatornarács, vízelvezető elemek</li>
+                <li>ipari elektronikai berendezések, villanyoszlop, trafóház</li>
+                <li>emléktáblák, szobrok, kegyeleti tárgyak</li>
+                <li>állványrendszer, zsalurendszer</li>
+                <li>ipari kábelek, nagyfeszültségű kábelek (háztartási kivételével)</li>
+                <li>hidak, hídkorlátok, felüljárók</li>
+                <li>vasúti alkatrészek és berendezések</li>
+                <li>tűzcsapok és szerelvényeik</li>
+                <li>távközlési eszközök, antennák, aknafedél</li>
+                <li>bálázott, préselt fémhulladék</li>
+              </ul>
+            
+              <h3>Engedély megszerzésének feltételei</h3>
+              <ul>
+                <li>Hulladékgazdálkodási engedély megléte</li>
+                <li>Telephely nélküli engedély esetén csak kereskedés, saját szállítás nélkül</li>
+                <li>Telephelyi begyűjtés esetén telepengedély és esetleg előzetes vizsgálati eljárás</li>
+              </ul>
+            
+              <h3>Nyilvántartási és adatszolgáltatási kötelezettségek</h3>
+              <ul>
+                <li>Anyagkísérő okmány kiállítása</li>
+                <li>Rendszeres elektronikus adatszolgáltatás a NAV felé</li>
+                <li>Készlet- és forgalmi nyilvántartás vezetése</li>
+              </ul>
+            
+              <h3>Pénzügyi biztosíték</h3>
+              <ul>
+                <li>Telephelyenként 5 millió Ft</li>
+                <li>Telephely nélküli tevékenységnél 10 millió Ft</li>
+                <li>Bizonyos feltételek mellett mérsékelhető</li>
+              </ul>
+            
+              <h3>Jogsértések és bírságok</h3>
+              <ul>
+                <li>Engedély nélküli tevékenység – akár több százmilliós bírság</li>
+                <li>Nyilvántartási és adatszolgáltatási kötelezettség megszegése</li>
+                <li>Anyagkísérő okmány hiánya vagy hibája</li>
+                <li>Felvásárlási szabályok megszegése</li>
+                <li>Ismételt jogsértés esetén nincs bírságmérséklés</li>
+              </ul>
+            </section>
+
+
+
+
+        </main>
+        <footer>
+            <p>© 2025 Környezetmenedzsment | Minden jog fenntartva</p>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="app.js"></script>
+</html>

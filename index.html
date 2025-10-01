@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="hu">
+    <head>
+        <title>Környezetmenedzsment</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="pic/Logp_végleges-removebg-preview.png" type="image/x-icon">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+              <div class="hamburger" onclick="toggleMenu()">☰</div>
+              <ul class="menu" id="menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu1')">Környezetvédelmi engedélyek</a>
+                  <ul class="submenu" id="submenu1">
+                    <li><a href="#">Komplex engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kornyhat.html">Környezeti hatástanulmány</a></li>
+                      <li><a href="elozet.html">Előzetes hatásvizsgálat</a></li>
+                      <li><a href="egyseg.html">Egységes Környezethasználati Engedély (EKHE) és IPPC Engedély</a></li>
+                      <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="#">Hulladékgazdálkodási engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel</a></li>
+                      <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése</a></li>
+                      <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése</a></li>
+                      <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése</a></li>
+                      <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése</a></li>
+                      <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése</a></li>
+                      <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="femker.html">Fémkereskedelmi engedély</a></li>
+                    <li><a href="#">Egyéb engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="hullex.html">Hulladék export/import</a></li>
+                      <li><a href="telepe.html">Telepengedély</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#lev">Levegőtisztaságvédelmi engedélyek</a></li>
+                    <li><a href="index.html#viz">Vízjogi engedélyek </a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="kornymegb.html">Környezetvédelmi megbízott</a>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu2')">Környezetvédelmi bevallás</a>
+                  <ul class="submenu" id="submenu2">
+                    <li><a href="alapb.html">Alapbejelentések</a></li>
+                    <li><a href="hullbe.html">Hulladékbevallás</a></li>
+                    <li><a href="eprbe.html">EPR/DRS</a></li>
+                    <li><a href="index.html#felszini-vizes">Felszíni vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#levegotisztasag">Levegőtisztaság-védelem</a></li>
+                    <li><a href="index.html#vizkeszlet">Vízkészlet járulék</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu4')">ISO</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="iso.html">ISO</a></li>
+                    <li><a href="index.html#iso-szabvanyok">Fő ISO szabványok</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="munktuz.html" onclick="openSubmenu(event, 'submenu5')">Munkavédelem/Tűzvédelem</a>
+                  <ul class="submenu" id="submenu5">
+                    <li><a href="munktuz.html">Munkavédelem/Tűzvédelem</a></li>
+                    <li><a href="munkv.html">Munkavédelem</a></li>
+                    <li><a href="tuzv.html">Tűzvédelem</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#kornyezeti-meresek" onclick="openSubmenu(event, 'submenu3')">Környezeti mérések</a>
+                  <ul class="submenu" id="submenu3">
+                    <li><a href="index.html#levm">Levegőtisztaság-védelmi mérések</a></li>
+                    <li><a href="index.html#vizm">Vízvédelmi mérések</a></li>
+                    <li><a href="index.html#tajm">Talajvédelmi mérések</a></li>
+                    <li><a href="index.html#zajm">Zaj- és rezgésmérések</a></li>
+                    <li><a href="index.html#hullm">Hulladékgazdálkodási mérések</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#szaktanacsadas">Szaktanácsadás</a>
+                </li>
+                <li>
+                  <a href="index.html#egyebresz" onclick="openSubmenu(event, 'submenu4')">Egyéb</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv</a></li>
+                    <li><a href="index.html#hullnyilvp">Hulladéknyilvántartó program</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#contact">Kapcsolat</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="home">
+              <img src="pic/Logp_végleges-removebg-preview.png" alt="" class="logoimg">
+                <h1>Környezetmenedzsment</h1>
+                <img src="pic/Névtelen terv.png" class="img2" alt="">
+            </section>
+
+            <section class="about">
+
+              <div class="aboutszov">
+                <h2>Bemutatkozás</h2>
+
+                <p class="abouttext"> Üdvözlöm, Tüdős Andrea okl. környezetmérnök és hulladékgazdálkodási szakértő vagyok.
+                    Főiskolai tanulmányaim befejezését követően, 2000-től, a környezetvédelem- és
+                    hulladékgazdálkodás területén dolgozom. Ez idő alatt sikerült tapasztalatot szereznem a
+                    környezetvédelmmel kapcsolatos feladatok ellátásában, legyen az engedélyeztetés,
+                    adatszolgáltatás, környezetvédelmi megbízotti tevékenység, hatóságokkal történő
+                    kapcsolattartás, ellenőrzéseken történő képviselet.
+                    Hogy ismereteimet gyarapítsam, 2018-ban meg szereztem a Munkavédelmi technikus és
+                    Tűzvédelmi előadói képesítést, hogy a környezetvédelemmel kapcsolatos feladatok mellett,
+                    ezeken a területeken is tudjam képviselni partnereimet.
+                    Az elmúlt 20 évben dolgoztam a közszolgáltatás területén, hulladékgyűjtő, -kezelő, -szállító, -
+                    kereskedő, -lerakó és -hasznosító Társaságoknál, továbbá Fémkereskedőnél. Minden
+                    munkahelyen hasznos tudásra és tapasztalatra tettem szert. Ezért döntöttem úgy, hogy saját
+                    vállakozásban folyatatom tevékenységemet, hogy képviseljem és segítsem ügyfeleimet és
+                    leendő partnereimet a munka- tűz- és környezetvédelem területén.
+                    Fontos számomra a környezetvédelem, és a körforgásos gazdálkodás, mert:
+                    <br>
+                    <strong class="strong">„A földet unokáinktól kaptuk kölcsön”</strong>
+                    <br>
+                    Szaktanácsadással személyesen állok ügyfeleim rendelkezésére előzetes egyeztetést követően
+                    természetesen az ország egész területén.
+                </p>
+
+                <p class="name">Tüdős Andrea</p>
+
+                </div>
+
+                <div class="aboutimg">
+                  <img src="pic/Logp_végleges-removebg-preview.png" alt="">
+                </div>
+            </section>
+
+            <section class="services">
+              <a href="#kornyv" class="service">
+                <img src="pic/icon1 (1).png" alt="Ikon 1">
+                <p>Környezetvédelmi engedélyek</p>
+              </a>
+              <a href="#kornymegb" class="service" style="background-color: #C9E4BB;">
+                <img src="pic/icon2.png" alt="Ikon 2">
+                <p>Környezetvédelm megbízott</p>
+              </a>
+              <a href="#bevall" class="service" style="background-color: #E3EDD5;">
+                <img src="pic/icon3.png" alt="Ikon 3">
+                <p>Bevallás, adatszolgáltatás</p>
+              </a>
+              <a href="#iso" class="service" style="background-color: #E2F0DF;">
+                <img src="pic/icon4.png" alt="Ikon 4">
+                <p>ISO</p>
+              </a>
+              <a href="#munkatuz" class="service" style="background-color: #CEE59D;">
+                <img src="pic/icon5.png" alt="Ikon 5">
+                <p>Munkavédelem</p>
+              </a>
+              <a href="#munkatuz" class="service" style="background-color: #CEE1CD;">
+                <img src="pic/icon6.png" alt="Ikon 6">
+                <p>Tűzvédelem</p>
+              </a>
+              <a href="#kornyezeti-meresek" class="service" style="background-color: #C0D998;">
+                <img src="pic/icon7.png" alt="Ikon 7">
+                <p>Környezeti mérések</p>
+              </a>
+              <a href="#szaktanacsadas" class="service" style="background-color: #336043;">
+                <img src="pic/icon9.png" alt="Ikon 9">
+                <p>Szaktanácsadás</p>
+              </a>
+              <a href="#egyebresz" class="service" style="background-color: #5e6145;">
+                <img src="pic/icon8.png" alt="Ikon 8">
+                <p>Egyéb</p>
+              </a>
+            </section>
+
+
+              <div class="kornypic">
+                <img class="img1"  src="pic/1 (6).jpg" alt="">
+                
+              </div>
+
+            <section id="kornyv" class="textsec sectext1">
+
+              <h3>Környezetvédelmi engedélyek</h3>
+
+              <p>A környezetvédelmi engedélyek beszerzése bonyolult, időigényes és bürokratikus folyamat, amely számos buktatót rejt magában. Pontos jogi- és szakmai ismeretek szükségesek ahhoz, hogy a hatósági elvárásokat teljesítve bonyolítsuk le az adott engedélyezési eljárást.</p>
+              <p>Vállaljuk a következő környezetvédelmi engedélyek engedélyezési eljárásának lebonyolítását, a linkekre kattintva részletes leírást talál az egyes engedélytípusokról.</p>
+            
+              <h3 id="korv-eng">Komplex engedélyek:</h3>
+              <ul>
+                <li><a href="kornyhat.html">Környezeti hatástanulmány ☛ Megnyitás</a></li>
+                <li><a href="elozet.html">Előzetes hatásvizsgálat ☛ Megnyitás</a></li>
+                <li><a href="egyseg.html">Egységes környezethasználati engedély (EKHE/IPPS) engedély ☛ Megnyitás </a></li>
+                <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+              </ul>
+          
+              <h3 id="hull">Hulladékgazdálkodási engedélyek:</h3>
+              <ul>
+                <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel ☛ Megnyitás</a></li>
+                <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése ☛ Megnyitás</a></li>
+                <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése ☛ Megnyitás</a></li>
+                <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése ☛ Megnyitás</a></li>
+                <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése ☛ Megnyitás</a></li>
+                <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése ☛ Megnyitás</a></li>
+                <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése ☛ Megnyitás</a></li>
+              </ul>
+        
+                <h3 id="fem"><a href="femker.html">Fémkereskedelmi engedély ☛ Megnyitás</a></h3>
+
+          
+              <h3 id="egyeb">Egyéb engedélyek:</h3>
+              <ul>
+                <li><a href="hullex.html">Hulladék export/import ☛ Megnyitás</a></li>
+                <li><a href="telepe.html">Telepengedély ☛ Megnyitás</a></li>
+                <li><a href="uke.html">Üzemi kárelhárítási terv ☛ Megnyitás</a></li>
+              </ul>
+          
+              <h3 id="lev">Levegőtisztaságvédelmi engedélyek:</h3>
+              <ul>
+                <li>Légszennyező diffúz-, és pontforrás létesítési-, üzemeltetési engedélyek</li>
+              </ul>
+          
+              <h3 id="viz">Vízjogi engedélyek:</h3>
+              <ul>
+                <li>Elvi vízjogi engedély</li>
+                <li>Vízjogi létesítési engedély</li>
+                <li>Vízjogi üzemeltetési engedély</li>
+                <li>Vízjogi fennmaradási engedély</li>
+                <li>Szennyvíz kibocsátási engedély</li>
+                <li>Önellenőrzési tervek</li>
+                <li>Vízkivételi engedély</li>
+              </ul>
+          
+              <p>Egyes engedélyek esetében az engedély megszerzése után is szükség lehet folyamatos monitoringra és adatszolgáltatási kötelezettségek teljesítésére.</p>
+              <p>Szolgáltatásunk kiterjedhet erre is, segítve az ügyfelet a jogszabályi megfelelés fenntartásában és az esetleges változások kezelésében.</p>
+            </section>
+
+            <div class="kornypic">
+                <img src="pic/pic3.jpg" alt="">
+            </div>
+
+            <section id="megbizott" class="textsec sectext3">
+              <h3 id="kornymegb"><a href="kornymegb.html">Környezetvédelmi megbízott ☛ Megnyitás</a></h3>
+              <p>A környezetvédelmi megbízott foglalkoztatását a környezetvédelmi megbízott alkalmazásának feltételéhez kötött környezethasználatok meghatározásáról szóló 93/1996. (VII. 4.) Korm. rendelet írja elő a környezethasználónak. Azonban a környezetvédelmi megbízotti tevékenység kulcsfontosságú szerepet játszik abban, hogy a Korm. rendelet hatályán kívüli vállalatok is megfeleljenek a szigorú környezetvédelmi jogszabályoknak és minimalizálják ökológiai lábnyomukat.</p>
+            </section>
+
+            <div class="kornypic">
+                <img src="pic/pic4.png" alt="">
+            </div>
+
+
+            <section id="bevall" class="textsec sectext2">
+
+              <h3>Környezetvédelmi bevallás</h3>
+
+              <p>A környezetvédelmi bevallások/adatszolgáltatások olyan rendszeres jelentések, amelyeket a vállalkozásoknak be kell nyújtaniuk az illetékes környezetvédelmi hatóság felé. Ezek az adatszolgáltatások biztosítják a környezeti terhelések és a környezethasználat nyomon követését, ellenőrzését, valamint alapul szolgálnak a környezetterhelési díjak és termékdíjak megállapításához.</p>
+              <p>A bevallási kötelezettség a környezethasználat jellegétől, mértékétől és az érintett környezeti elemtől (levegő, víz, talaj, hulladék, zaj) függ. A szabályozás összetett, és a bevallások gyakorisága (havi, negyedéves, éves) is változó lehet.</p>
+            
+              <h3 id="alapbejelentesek"><a href="alapb.html">Alapbejelentések ☛ Megnyitás: </a></h3>
+              <ul>
+                <li>Környezetvédelmi alapnyilvántartás (KAR)</li>
+                <li>Környezetvédelmi ügyfél jel (KÜJ)</li>
+                <li>Környezetvédelmi területi jel (KTJ)</li>
+              </ul>
+            
+              <h3 id="hulladekbevallas"><a href="hullbe.html">Hulladékbevallás ☛ Megnyitás:</a></h3>
+              <ul>
+                <li>OKIR rendszerbe való bejelentés</li>
+                <li>Éves és negyedéves hulladékbevallások</li>
+              </ul>
+            
+              <h3 id="eprdrs"><a href="eprbe.html">EPR/DRS, stb bevallás ☛ Megnyitás:</a></h3>
+            
+              <h3 id="felszini-vizes">Felszíni vizes adatszolgáltatás:</h3>
+              <ul>
+                <li>Vízminőség-védelmi alapbejelentés (VAL)</li>
+                <li>Vízminőség-védelmi éves bejelentés (VÉL)</li>
+              </ul>
+            
+              <h3 id="felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</h3>
+              <ul>
+                <li>Felszín alatti víz és földtani közeg (FAVI-ENG)</li>
+                <li>Monitoring információs rendszer (MIR-K)</li>
+                <li>Felszín alatti kármentesítési információ (MIR-KÁRINFÓ)</li>
+              </ul>
+            
+              <h3 id="levegotisztasag">Levegőtisztaság-védelem:</h3>
+              <ul>
+                <li>Levegőtisztaság-védelmi adatszolgáltatás (LAL/v)</li>
+                <li>Levegőtisztaság-védelmi adatszolgáltatás hűtőre, légkondícionálóra és hőszivattyúra (LAL/FL)</li>
+                <li>Légszennyezés mértéke éves bejelentés (LM-lap)</li>
+              </ul>
+            
+              <h3 id="vizkeszlet">Vízkészlet járulék:</h3>
+              <ul>
+                <li>Vízkészlet járulék befizetés</li>
+              </ul>
+            </section>
+
+            <div class="kornypic">
+              <img src="pic/1 (2).jpg" alt="">
+            </div>
+
+
+            <section id="iso" class="textsec sectext4">
+              <h3><a href="iso.html">ISO szabványok ☛ Megnyitás:</a></h3>
+              <p>Az ISO szabványok rendszere önkéntes, nemzetközi irányítási rendszereket írnak le. A céljuk, hogy segítsék a vállalatokat a hatékonyság, a minőség és a biztonság javításában. Az ISO tanúsítványok megszerzése komoly versenyelőnyt jelenthet a piacon.</p>
+
+              <h3 id="iso-szabvanyok">Fő ISO szabványok:</h3>
+              <ul>
+                <li><strong>ISO 9001 (Minőségirányítás):</strong> A vállalat minőségirányítási rendszerét írja le. Célja a vevői elégedettség növelése és a folyamatos fejlődés biztosítása.</li>
+                <li><strong>ISO 14001 (Környezetközpontú Irányítás):</strong> A környezetvédelmi szempontok kezelésével foglalkozik. Segíti a cégeket a környezeti lábnyomuk csökkentésében, és a jogszabályoknak való megfelelésben.</li>
+                <li><strong>ISO 45001 (Munkahelyi Egészség és Biztonság):</strong> A munkavállalók biztonságát és egészségét hivatott védeni. A cégeknek segít a munkahelyi balesetek és megbetegedések kockázatának csökkentésében.</li>
+              </ul>
+            </section>
+
+            <div class="kornypic">
+                <img src="pic/pic1.jpg" alt="">
+            </div>
+
+            <section id="munkatuz" class="textsec sectext5">
+              <h3 id="munkaved-tuzved"><a href="munktuz.html">Munkavédelem / Tűzvédelem ☛ Megnyitás:</a></h3>
+              <p>A munka- és tűzvédelem alapvető fontosságú minden vállalkozás számára, hiszen a munkavállalók biztonságát, egészségét és a cég vagyonát védi. Nem csupán jogszabályi kötelezettség, hanem a felelős és etikus vállalati működés kulcseleme is. A szolgáltatás célja, hogy a cégek teljes mértékben megfeleljenek a vonatkozó előírásoknak, minimalizálják a balesetek és a káresemények kockázatát, és biztonságos munkakörnyezetet teremtsenek.</p>
+              <p>A helyszíni szemle alkalmával felmérésre kerülnek a munkahelyi- és tűzvédelmi körülmények a jogszabályi követelmények szempontjából. A felmérés eredményét átláthatóan összefoglaljuk és javaslatot teszünk az utólagos intézkedésekre. A helyszíni tapasztalatok alapján elkészítjük a cégre szabott tűzvédelmi- és munkavédelmi dokumentációs hátteret.</p>
+
+              <ul>
+                <li id="munkv"><a href="munkv.html">Munkavédelem ☛ Megnyitás</a></li>
+                <li id="tuzv"><a href="tuzv.html">Tűzvédelem ☛ Megnyitás</a></li>
+              </ul>
+            </section>
+
+            <div class="kornypic">
+                <img src="pic/pic2.jpg" alt="">
+            </div>
+
+            <section id="kornyezeti-meresek" class="textsec sectext6">
+              <h3>Környezeti mérések</h3>
+              <p>A környezeti mérések alapvető fontosságúak a környezetvédelemben. Céljuk kettős: egyrészt a jogszabályi megfelelőség ellenőrzése, másrészt a környezeti hatások nyomon követése és a megelőző intézkedések hatékonyságának igazolása.</p>
+            
+              <h3 id="levm">Levegőtisztaság-védelmi mérések:</h3>
+              <ul>
+                <li>Légszennyező pontforrások mérése</li>
+                <li>Immissziós mérések</li>
+                <li>Szaghatás vizsgálat</li>
+              </ul>
+            
+              <h3 id="vizm">Vízvédelmi mérések:</h3>
+              <ul>
+                <li>Szennyvízkibocsátás mérése</li>
+                <li>Felszíni vizek minőségének mérése</li>
+                <li>Felszín alatti vizek (talajvíz) monitoringja</li>
+              </ul>
+            
+              <h3 id="tajm">Talajvédelmi mérések:</h3>
+              <ul>
+                <li>Talajmintavétel és elemzés</li>
+              </ul>
+            
+              <h3 id="zajm">Zaj- és rezgésmérések:</h3>
+              <ul>
+                <li>Zajkibocsátás mérése</li>
+                <li>Zajimmissziós mérések</li>
+                <li>Rezgésmérések</li>
+              </ul>
+            
+              <h3 id="hullm">Hulladékgazdálkodási mérések:</h3>
+              <ul>
+                <li>Hulladék összetételének vizsgálata</li>
+                <li>Szennyvíziszap, komposzt minősítése</li>
+              </ul>
+            </section>
+
+            <div class="kornypic">
+                <img src="pic/pexels-tibszabo-16926469.jpg" alt="">
+            </div>
+
+            <section id="szaktanacsadas" class="textsec sectext7">
+              <h3>Szaktanácsadás</h3>
+              <p>A környezetvédelemmel kapcsolatos feladatok és az ehhez kapcsolódó szolgáltatások köre széles. A jogszabályi környezet határozza meg egy adott társaságnál azokat a kötelezettségeket, amelyek teljesítéséhez szakértői támogatásra lehet szükség. Szaktanácsadásunk célja, hogy a cégek a lehető leghatékonyabban, jogszabályi megfeleléssel és fenntartható módon végezzék tevékenységüket.</p>
+            </section>
+
+            <div class="kornypic">
+                <img src="pic/1 (5).jpg" alt="">
+            </div>
+
+            <section id="egyebresz" class="sectext8 textsec">
+                <h2>Egyéb</h2>
+                <ul>
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet ☛ Megnyitás</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv ☛ Megnyitás</a></li>
+                    <li id="hullnyilvp">Hulladéknyilvántartó program</li>
+                </ul>
+            </section>
+
+
+            <section id="contact" class="contact">
+    <h2 style="margin-bottom: 1.5rem;">Elérhetőségek</h2>
+    
+    <p style="font-size: 1.1rem; font-weight: bold;">Környezetmenedzsment</p>
+
+    <p>
+      <a href="tel:+36708579912" style="color: #007BFF; text-decoration: none; font-size: 1rem;">
+        📞 06-70-857-99-12
+      </a>
+    </p>
+
+    <p>
+      <a href="mailto:info@kornyezetmenedzsment.hu" style="color: #007BFF; text-decoration: none; font-size: 1rem;">
+        ✉️ info@kornyezetmenedzsment.hu
+      </a>
+    </p>
+
+    <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid #ddd;">
+
+    <h3>Adatok</h3>
+    <p><strong>Tüdős Andrea E.V.</strong> – 60674452</p>
+    <p><strong>Adószám:</strong> 91210878-1-33</p>
+    <p>
+      <a href="https://maps.google.com/?q=2750+Nagykőrös,+Kecskeméti+út+75.+D.Ipcs.+2./9." target="_blank" style="color: #007BFF; text-decoration: none;">
+        📍 2750 Nagykőrös, Kecskeméti út 75. D.Ipcs. 2./9.
+      </a>
+    </p>
+  </div>
+</section>
+
+
+
+
+        </main>
+        <footer>
+            <p>© 2025 Környezetmenedzsment | Minden jog fenntartva</p>
+        </footer>
+
+        <script src="app.js"></script>
+    </body>
+</html>

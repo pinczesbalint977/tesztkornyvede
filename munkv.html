@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Környezetmenedzsment</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+              <div class="hamburger" onclick="toggleMenu()">☰</div>
+              <ul class="menu" id="menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu1')">Környezetvédelmi engedélyek</a>
+                  <ul class="submenu" id="submenu1">
+                    <li><a href="#">Komplex engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kornyhat.html">Környezeti hatástanulmány</a></li>
+                      <li><a href="elozet.html">Előzetes hatásvizsgálat</a></li>
+                      <li><a href="egyseg.html">Egységes Környezethasználati Engedély (EKHE) és IPPC Engedély</a></li>
+                      <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="#">Hulladékgazdálkodási engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel</a></li>
+                      <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése</a></li>
+                      <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése</a></li>
+                      <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése</a></li>
+                      <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése</a></li>
+                      <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése</a></li>
+                      <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="femker.html">Fémkereskedelmi engedély</a></li>
+                    <li><a href="#">Egyéb engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="hullex.html">Hulladék export/import</a></li>
+                      <li><a href="telepe.html">Telepengedély</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#lev">Levegőtisztaságvédelmi engedélyek</a></li>
+                    <li><a href="index.html#viz">Vízjogi engedélyek </a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="kornymegb.html">Környezetvédelmi megbízott</a>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu2')">Környezetvédelmi bevallás</a>
+                  <ul class="submenu" id="submenu2">
+                    <li><a href="alapb.html">Alapbejelentések</a></li>
+                    <li><a href="hullbe.html">Hulladékbevallás</a></li>
+                    <li><a href="eprbe.html">EPR/DRS</a></li>
+                    <li><a href="index.html#felszini-vizes">Felszíni vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#levegotisztasag">Levegőtisztaság-védelem</a></li>
+                    <li><a href="index.html#vizkeszlet">Vízkészlet járulék</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu4')">ISO</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="iso.html">ISO</a></li>
+                    <li><a href="index.html#iso-szabvanyok">Fő ISO szabványok</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="munktuz.html" onclick="openSubmenu(event, 'submenu5')">Munkavédelem/Tűzvédelem</a>
+                  <ul class="submenu" id="submenu5">
+                    <li><a href="munktuz.html">Munkavédelem/Tűzvédelem</a></li>
+                    <li><a href="munkv.html">Munkavédelem</a></li>
+                    <li><a href="tuzv.html">Tűzvédelem</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#kornyezeti-meresek" onclick="openSubmenu(event, 'submenu3')">Környezeti mérések</a>
+                  <ul class="submenu" id="submenu3">
+                    <li><a href="index.html#levm">Levegőtisztaság-védelmi mérések</a></li>
+                    <li><a href="index.html#vizm">Vízvédelmi mérések</a></li>
+                    <li><a href="index.html#tajm">Talajvédelmi mérések</a></li>
+                    <li><a href="index.html#zajm">Zaj- és rezgésmérések</a></li>
+                    <li><a href="index.html#hullm">Hulladékgazdálkodási mérések</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#szaktanacsadas">Szaktanácsadás</a>
+                </li>
+                <li>
+                  <a href="index.html#egyebresz" onclick="openSubmenu(event, 'submenu4')">Egyéb</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv</a></li>
+                    <li><a href="index.html#hullnyilvp">Hulladéknyilvántartó program</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#contact">Kapcsolat</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="home">
+              <img src="pic/Logp_végleges-removebg-preview.png" alt="" class="logoimg">
+                <h1>Környezetmenedzsment</h1>
+                <img src="pic/Névtelen terv.png" class="img2" alt="">
+            </section>
+            <section class="textsec">
+                <h2>Munkavédelem</h2>
+                <p>
+                    A munkavédelem alapvető fontosságú terület minden vállalkozás életében, hiszen célja a munkavállalók testi épségének és egészségének megóvása a munkavégzés során. 
+                    Ez nem csupán jogszabályi kötelezettség, hanem etikai alapelv és gazdasági racionalitás is, hiszen a biztonságos munkakörnyezet növeli a hatékonyságot, csökkenti a baleseteket és a betegszabadságok számát, valamint erősíti a munkáltató jó hírnevét.
+                </p>
+                <p>
+                    Magyarországon a munkavédelem jogszabályi alapját elsősorban az 1993. évi XCIII. törvény a munkavédelemről (Mvt.) és a kapcsolódó kormányrendeletek (pl. az egyéni védőeszközökről, a zaj- és rezgésvédelemről, a veszélyes anyagokról) alkotják.
+                </p>
+                <h3>A Munkavédelem Főbb Területei és Céljai</h3>
+                <ol>
+                    <li>
+                        <strong>Munkahelyi kockázatértékelés:</strong>
+                        <ul>
+                            <li>Ez a munkavédelem alapja. A munkáltató köteles felmérni és írásban rögzíteni a munkahelyen fennálló valamennyi kockázatot, ami a munkavállalók egészségét vagy biztonságát veszélyeztetheti (pl. gépek, berendezések, anyagok, technológia, munkakörnyezet, munkaszervezés, pszichoszociális tényezők).</li>
+                            <li>Meg kell határozni a kockázatok mértékét és a szükséges megelőző intézkedéseket.</li>
+                            <li>Ezt a felmérést rendszeresen, de legalább 3 évente, továbbá technológiai változás, új gép üzembe helyezése vagy munkabaleset után azonnal felül kell vizsgálni.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Munkavédelmi oktatás:</strong>
+                        <ul>
+                            <li>Minden munkavállalót köteles a munkáltató munkába állás előtt, majd rendszeresen (általában évente vagy két évente, a kockázatoktól függően) oktatásban részesíteni a munkahelyi kockázatokról, a megelőző intézkedésekről, az egyéni védőeszközök használatáról, a vészhelyzeti eljárásokról.</li>
+                            <li>Az oktatásnak érthetőnek és dokumentáltnak kell lennie.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Egyéni védőeszközök (EVEE) biztosítása:</strong>
+                        <ul>
+                            <li>Amennyiben a kollektív műszaki védelem nem elegendő, a munkáltató köteles a kockázatoknak megfelelő, tanúsított egyéni védőeszközöket (pl. védősisak, védőszemüveg, kesztyű, védőlábbeli, hallásvédő, légzésvédő) biztosítani, azok használatát betanítani, és karbantartásukról gondoskodni.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Gépbiztonság és berendezések üzemeltetése:</strong>
+                        <ul>
+                            <li>A gépek és berendezések csak biztonságos állapotban, a jogszabályi előírásoknak és a gyártói utasításoknak megfelelően üzemeltethetők.</li>
+                            <li>Rendszeres (időszakos) biztonsági felülvizsgálatuk, karbantartásuk és javításuk kötelező.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Veszélyes anyagok és készítmények kezelése:</strong>
+                        <ul>
+                            <li>A veszélyes anyagokkal dolgozó munkahelyeken biztosítani kell a biztonsági adatlapokat, a megfelelő tárolást, jelölést, egyéni védőeszközöket, valamint a munkavállalók oktatását a kockázatokról és a helyes kezelésről.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Munkahelyi környezet és ergonómia:</strong>
+                        <ul>
+                            <li>A munkahelyi környezetnek (világítás, hőmérséklet, zaj, szellőzés) meg kell felelnie az egészségügyi és biztonsági előírásoknak.</li>
+                            <li>Az ergonómiai szempontok figyelembevétele (pl. megfelelő székek, billentyűzet, monitor elhelyezése) csökkenti a mozgásszervi panaszok kialakulását.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Munkahelyi elsősegélynyújtás:</strong>
+                        <ul>
+                            <li>Biztosítani kell az elsősegélynyújtáshoz szükséges felszerelést és a kiképzett elsősegélynyújtókat.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Munkabalesetek és foglalkozási megbetegedések kivizsgálása és bejelentése:</strong>
+                        <ul>
+                            <li>Minden munkabalesetet és foglalkozási megbetegedést ki kell vizsgálni, az okokat fel kell tárni, és a szükséges intézkedéseket meg kell tenni az ismétlődés elkerülése érdekében.</li>
+                            <li>Bizonyos esetekben a munkabalesetet be kell jelenteni a hatóságoknak.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Mentális egészség és pszichoszociális kockázatok:</strong>
+                        <ul>
+                            <li>Egyre nagyobb hangsúlyt kap a stressz, a munkahelyi kiégés és a pszichoszociális kockázatok kezelése, amelyek szintén hatással lehetnek a munkavállalók jóllétére.</li>
+                        </ul>
+                    </li>
+                </ol>
+                <p>
+                    <strong>Miért van szükség szakemberre?</strong> 
+                    A munkavédelmi feladatok ellátása a munkáltató felelőssége. Mivel a terület rendkívül speciális és dinamikusan változó jogszabályi környezet jellemzi, a legtöbb vállalkozás számára elengedhetetlen egy külső munkavédelmi szakember bevonása.
+                </p>
+            </section>
+
+
+
+
+        </main>
+        <footer>
+            <p>© 2025 Környezetmenedzsment | Minden jog fenntartva</p>
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="app.js"></script>
+</html>

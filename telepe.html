@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Környezetmenedzsment</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+              <div class="hamburger" onclick="toggleMenu()">☰</div>
+              <ul class="menu" id="menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu1')">Környezetvédelmi engedélyek</a>
+                  <ul class="submenu" id="submenu1">
+                    <li><a href="#">Komplex engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kornyhat.html">Környezeti hatástanulmány</a></li>
+                      <li><a href="elozet.html">Előzetes hatásvizsgálat</a></li>
+                      <li><a href="egyseg.html">Egységes Környezethasználati Engedély (EKHE) és IPPC Engedély</a></li>
+                      <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="#">Hulladékgazdálkodási engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel</a></li>
+                      <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése</a></li>
+                      <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése</a></li>
+                      <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése</a></li>
+                      <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése</a></li>
+                      <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése</a></li>
+                      <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="femker.html">Fémkereskedelmi engedély</a></li>
+                    <li><a href="#">Egyéb engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="hullex.html">Hulladék export/import</a></li>
+                      <li><a href="telepe.html">Telepengedély</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#lev">Levegőtisztaságvédelmi engedélyek</a></li>
+                    <li><a href="index.html#viz">Vízjogi engedélyek </a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="kornymegb.html">Környezetvédelmi megbízott</a>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu2')">Környezetvédelmi bevallás</a>
+                  <ul class="submenu" id="submenu2">
+                    <li><a href="alapb.html">Alapbejelentések</a></li>
+                    <li><a href="hullbe.html">Hulladékbevallás</a></li>
+                    <li><a href="eprbe.html">EPR/DRS</a></li>
+                    <li><a href="index.html#felszini-vizes">Felszíni vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#levegotisztasag">Levegőtisztaság-védelem</a></li>
+                    <li><a href="index.html#vizkeszlet">Vízkészlet járulék</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu4')">ISO</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="iso.html">ISO</a></li>
+                    <li><a href="index.html#iso-szabvanyok">Fő ISO szabványok</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="munktuz.html" onclick="openSubmenu(event, 'submenu5')">Munkavédelem/Tűzvédelem</a>
+                  <ul class="submenu" id="submenu5">
+                    <li><a href="munktuz.html">Munkavédelem/Tűzvédelem</a></li>
+                    <li><a href="munkv.html">Munkavédelem</a></li>
+                    <li><a href="tuzv.html">Tűzvédelem</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#kornyezeti-meresek" onclick="openSubmenu(event, 'submenu3')">Környezeti mérések</a>
+                  <ul class="submenu" id="submenu3">
+                    <li><a href="index.html#levm">Levegőtisztaság-védelmi mérések</a></li>
+                    <li><a href="index.html#vizm">Vízvédelmi mérések</a></li>
+                    <li><a href="index.html#tajm">Talajvédelmi mérések</a></li>
+                    <li><a href="index.html#zajm">Zaj- és rezgésmérések</a></li>
+                    <li><a href="index.html#hullm">Hulladékgazdálkodási mérések</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#szaktanacsadas">Szaktanácsadás</a>
+                </li>
+                <li>
+                  <a href="index.html#egyebresz" onclick="openSubmenu(event, 'submenu4')">Egyéb</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv</a></li>
+                    <li><a href="index.html#hullnyilvp">Hulladéknyilvántartó program</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#contact">Kapcsolat</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="home">
+              <img src="pic/Logp_végleges-removebg-preview.png" alt="" class="logoimg">
+                <h1>Környezetmenedzsment</h1>
+                <img src="pic/Névtelen terv.png" class="img2" alt="">
+            </section>
+
+            <section class="textsec">
+              <h2>Telepengedély</h2>
+              <p>
+                A telepengedély egy olyan hatósági engedély, amely bizonyos ipari, szolgáltató vagy egyéb gazdasági tevékenységet végző létesítmények működéséhez szükséges Magyarországon. Célja annak biztosítása, hogy a telephely és az ott végzett tevékenység megfeleljen a jogszabályi előírásoknak, különösen az egészségügyi, környezetvédelmi, tűzvédelmi és építésügyi szabályoknak, valamint a helyi rendezési terveknek.
+              </p>
+              <p>
+                A telepengedélyezési eljárás szabályozását alapvetően a 57/2013. (II. 27.) Korm. rendelet a telepengedélyezési eljárásról és a bejelentéshez kötött tevékenységekről tartalmazza.
+              </p>
+            
+              <h3>Mikor van szükség telepengedélyre?</h3>
+              <p>
+                A rendelet pontosan meghatározza azoknak a tevékenységeknek a körét, amelyek telepengedélyhez vagy csupán bejelentéshez kötöttek. Fontos megjegyezni, hogy a szabályozás dinamikus, és érdemes mindig ellenőrizni a legfrissebb előírásokat.
+              </p>
+            
+              <p>Alapvetően két kategóriát különböztetünk meg:</p>
+            
+              <h3>1. Telepengedélyhez kötött tevékenységek:</h3>
+              <ul>
+                <li>Ezek azok a tevékenységek, amelyek potenciálisan nagyobb környezeti, egészségügyi vagy egyéb kockázatokkal járhatnak, ezért alaposabb hatósági vizsgálatot igényelnek a működés megkezdése előtt.</li>
+                <li>A rendelet 1. melléklete sorolja fel ezeket a tevékenységeket.</li>
+                <li>Példák: bizonyos ipari termelő tevékenységek (pl. fémmegmunkálás, műanyag-feldolgozás), autószerelő műhelyek, gumijavítók, nagyobb vendéglátóhelyek, élelmiszer-feldolgozó üzemek, állattartó telepek (bizonyos méret felett), hulladékgyűjtő és -előkezelő helyek, szervizek.</li>
+              </ul>
+            
+              <h3>2. Bejelentéshez kötött tevékenységek:</h3>
+              <ul>
+                <li>Ezek azok a tevékenységek, amelyek kisebb kockázattal járnak, így elegendő a tevékenység megkezdése előtt bejelentést tenni a jegyző felé. A jegyző tudomásul veszi a bejelentést, és a tevékenység a bejelentést követően megkezdhető.</li>
+                <li>A rendelet 2. melléklete sorolja fel ezeket a tevékenységeket.</li>
+                <li>Példák: kisebb kézműves műhelyek, irodák, kiskereskedelmi egységek, szépségszalonok, masszázsszalonok, raktározási tevékenységek.</li>
+              </ul>
+            
+              <h3>Ki az illetékes hatóság?</h3>
+              <p>
+                Az eljárást általában a település (fővárosban a kerületi) önkormányzat jegyzője folytatja le.
+              </p>
+              <p>
+                <strong>A bejelentéshez kötött tevékenységek esetén:</strong> Az eljárás egyszerűbb. A tevékenység megkezdése előtt bejelentést kell tenni a jegyzőhöz, aki azt nyilvántartásba veszi. Fontos, hogy a bejelentés nem mentesít a tevékenységre vonatkozó egyéb (pl. környezetvédelmi, munkavédelmi) jogszabályi előírások betartása alól!
+              </p>
+            </section>
+
+
+
+        </main>
+        <footer>
+            <!-- place footer here -->
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="app.js"></script>
+</html>

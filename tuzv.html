@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Környezetmenedzsment</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+              <div class="hamburger" onclick="toggleMenu()">☰</div>
+              <ul class="menu" id="menu">
+                <li><a href="index.html">Kezdőlap</a></li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu1')">Környezetvédelmi engedélyek</a>
+                  <ul class="submenu" id="submenu1">
+                    <li><a href="#">Komplex engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kornyhat.html">Környezeti hatástanulmány</a></li>
+                      <li><a href="elozet.html">Előzetes hatásvizsgálat</a></li>
+                      <li><a href="egyseg.html">Egységes Környezethasználati Engedély (EKHE) és IPPC Engedély</a></li>
+                      <li><a href="kornyvfel.html">Környezetvédelmi felülvizsgálat</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="#">Hulladékgazdálkodási engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="kozvet.html">Közvetítő és a kereskedő nyilvántartásba vétel</a></li>
+                      <li><a href="hullszall.html">Hulladékszállítás nyilvántartásba vételéhez kötött tevékenység bejelentése</a></li>
+                      <li><a href="hullgyujteng.html">Hulladék gyűjtésének engedélyeztetése</a></li>
+                      <li><a href="hullszalleng.html">Hulladék szállításának engedélyeztetése</a></li>
+                      <li><a href="kozvet.html">Hulladék közvetítésének és kereskedelmének engedélyeztetése</a></li>
+                      <li><a href="hullhasz.html">Hulladékkezelés/hasznosítás engedélyeztetése</a></li>
+                      <li><a href="hullart.html">Hulladék ártalmatlanítás engedélyeztetése</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="femker.html">Fémkereskedelmi engedély</a></li>
+                    <li><a href="#">Egyéb engedélyek</a>
+                    <ul class="submenu" id="submenu-komplex">
+                      <li><a href="hullex.html">Hulladék export/import</a></li>
+                      <li><a href="telepe.html">Telepengedély</a></li>
+                    </ul>
+                    </li>
+                    <li><a href="index.html#lev">Levegőtisztaságvédelmi engedélyek</a></li>
+                    <li><a href="index.html#viz">Vízjogi engedélyek </a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="kornymegb.html">Környezetvédelmi megbízott</a>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu2')">Környezetvédelmi bevallás</a>
+                  <ul class="submenu" id="submenu2">
+                    <li><a href="alapb.html">Alapbejelentések</a></li>
+                    <li><a href="hullbe.html">Hulladékbevallás</a></li>
+                    <li><a href="eprbe.html">EPR/DRS</a></li>
+                    <li><a href="index.html#felszini-vizes">Felszíni vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#felszin-alatti-vizes">Felszín-alatti vizes adatszolgáltatás</a></li>
+                    <li><a href="index.html#levegotisztasag">Levegőtisztaság-védelem</a></li>
+                    <li><a href="index.html#vizkeszlet">Vízkészlet járulék</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#" onclick="openSubmenu(event, 'submenu4')">ISO</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="iso.html">ISO</a></li>
+                    <li><a href="index.html#iso-szabvanyok">Fő ISO szabványok</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="munktuz.html" onclick="openSubmenu(event, 'submenu5')">Munkavédelem/Tűzvédelem</a>
+                  <ul class="submenu" id="submenu5">
+                    <li><a href="munktuz.html">Munkavédelem/Tűzvédelem</a></li>
+                    <li><a href="munkv.html">Munkavédelem</a></li>
+                    <li><a href="tuzv.html">Tűzvédelem</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#kornyezeti-meresek" onclick="openSubmenu(event, 'submenu3')">Környezeti mérések</a>
+                  <ul class="submenu" id="submenu3">
+                    <li><a href="index.html#levm">Levegőtisztaság-védelmi mérések</a></li>
+                    <li><a href="index.html#vizm">Vízvédelmi mérések</a></li>
+                    <li><a href="index.html#tajm">Talajvédelmi mérések</a></li>
+                    <li><a href="index.html#zajm">Zaj- és rezgésmérések</a></li>
+                    <li><a href="index.html#hullm">Hulladékgazdálkodási mérések</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#szaktanacsadas">Szaktanácsadás</a>
+                </li>
+                <li>
+                  <a href="index.html#egyebresz" onclick="openSubmenu(event, 'submenu4')">Egyéb</a>
+                  <ul class="submenu" id="submenu4">
+                    <li><a href="kvt.html">Környezetvédelmi tervfejezet</a></li>
+                    <li><a href="uke.html">Üzemi kárelhárítási terv</a></li>
+                    <li><a href="index.html#hullnyilvp">Hulladéknyilvántartó program</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="index.html#contact">Kapcsolat</a>
+                </li>
+              </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="home">
+              <img src="pic/Logp_végleges-removebg-preview.png" alt="" class="logoimg">
+                <h1>Környezetmenedzsment</h1>
+                <img src="pic/Névtelen terv.png" class="img2" alt="">
+            </section>
+
+            <section class="textsec">
+                <h2>Tűzvédelem</h2>
+                <p>
+                    A tűzvédelem létfontosságú szakterület minden ingatlan, létesítmény és vállalkozás számára, hiszen célja a tűzesetek megelőzése, a tűz terjedésének megakadályozása, 
+                    a keletkező károk minimalizálása, valamint a benn tartózkodók életének és a vagyonnak a megóvása. 
+                    Ez nem csupán jogszabályi kötelezettség, hanem alapvető felelősség is, hiszen egy tűzeset beláthatatlan következményekkel járhat.
+                </p>
+                <p>
+                    Magyarországon a tűzvédelem jogszabályi alapját elsősorban az 1996. évi XXXI. törvény a tűz elleni védekezésről, a műszaki mentésről és a tűzoltóságról (Tvt.), 
+                    valamint a 54/2014. (XII. 5.) BM rendelet az Országos Tűzvédelmi Szabályzatról (OTSZ) és számos kapcsolódó jogszabály és szabvány alkotja.
+                </p>
+                <h3>A Tűzvédelem Főbb Területei és Céljai</h3>
+                <ol>
+                    <li>
+                        <strong>Tűzvédelmi Szabályzat készítése:</strong>
+                        <ul>
+                            <li>Bizonyos gazdálkodó szervezetek kötelesek tűzvédelmi szabályzatot készíteni (pl. ahol 5 főnél több munkavállalót foglalkoztatnak, vagy 50 főt meghaladó befogadóképességű létesítményt üzemeltetnek).</li>
+                            <li>A dokumentum részletesen rögzíti a tűzmegelőzési és tűzoltási feladatokat, a felelősségi köröket, az eljárásokat, a tűzvédelmi eszközöket és berendezéseket.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Tűzveszélyességi Osztályba Sorolás:</strong>
+                        <ul>
+                            <li>Minden épületet, építményt, létesítményt, szabadteret és technológiát tűzveszélyességi osztályba kell sorolni (A–E), a bennük tárolt vagy feldolgozott anyagok és a technológia alapján.</li>
+                            <li>Ez határozza meg a további tűzvédelmi előírásokat.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Tűzvédelmi Oktatás:</strong>
+                        <ul>
+                            <li>A munkavállalókat rendszeresen (munkába lépéskor, majd legalább évente) oktatásban kell részesíteni a tűzvédelmi előírásokról, a menekülési útvonalakról, a tűzjelzés módjáról, a tűzoltó készülékek használatáról és a tűz esetén követendő magatartásról.</li>
+                            <li>Az oktatásnak dokumentáltnak kell lennie.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Tűzoltó készülékek és berendezések:</strong>
+                        <ul>
+                            <li>Megfelelő számú és típusú tűzoltó készüléket (pl. porral oltó, habbal oltó, CO2-vel oltó) kell biztosítani, és azok rendszeres ellenőrzéséről, karbantartásáról gondoskodni kell (csak szakcég végezheti).</li>
+                            <li>Nagyobb létesítményekben tűzivíz-hálózat, tűzjelző és oltórendszerek kiépítése is kötelező lehet.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Menekülési útvonalak és jelölések:</strong>
+                        <ul>
+                            <li>Az útvonalakat szabadon kell tartani, jól láthatóan jelölni, és biztosítani a biztonságos kijutást tűz esetén.</li>
+                            <li>Vészvilágítás kiépítése is szükséges lehet.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Tűzgátló szerkezetek és tűzszakaszok:</strong>
+                        <ul>
+                            <li>Az épületeket tűzszakaszokra kell osztani tűzgátló falakkal és ajtókkal, hogy megakadályozzák a tűz gyors terjedését.</li>
+                            <li>A tűzgátló nyílászárókat rendszeresen ellenőrizni kell.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Villamos berendezések felülvizsgálata:</strong>
+                        <ul>
+                            <li>A tűzveszélyes hibák megelőzése érdekében a villamos hálózatokat és berendezéseket rendszeresen felül kell vizsgálni (érintésvédelem, villámvédelem, erősáramú berendezések időszakos felülvizsgálata).</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Tűzveszélyes tevékenységek szabályozása:</strong>
+                        <ul>
+                            <li>A fokozott tűzveszélyű tevékenységek (pl. hegesztés, nyílt láng használata, robbanásveszélyes anyagok kezelése) csak megfelelő engedélyezés, felügyelet és biztonsági intézkedések mellett végezhetők.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <strong>Tűzriadó Terv:</strong>
+                        <ul>
+                            <li>Kötelező a tűzriadó terv elkészítése, amely részletesen leírja a tűz esetén követendő magatartást, a riasztás rendjét, a menekülési útvonalakat és a tűzoltási feladatokat.</li>
+                            <li>Gyakorló riadókat is tartani kell.</li>
+                        </ul>
+                    </li>
+                </ol>
+                <p>
+                    <strong>Miért van szükség szakemberre?</strong> 
+                    A tűzvédelmi feladatok ellátása a munkáltató/üzemeltető felelőssége. A speciális és folyamatosan változó jogszabályi környezet miatt elengedhetetlen egy külső tűzvédelmi szakember bevonása.
+                </p>
+            </section>
+
+
+
+
+
+        </main>
+        <footer>
+            <!-- place footer here -->
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script src="app.js"></script>
+</html>
