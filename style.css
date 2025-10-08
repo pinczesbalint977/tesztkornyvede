@@ -3,12 +3,14 @@
   padding: 0;
   box-sizing: border-box;
   scroll-behavior: smooth;
+ 
 
 }
 
 body {
   margin: 0;
   font-family: Arial, sans-serif;
+
 }
 
 nav {
@@ -246,6 +248,7 @@ nav {
     align-items: center;
     padding: 3%;
     position: relative;
+    text-align: justify;
 }
 
 
@@ -419,7 +422,7 @@ strong{
 
 .textsec{
 
-
+ text-align: justify;
   padding: 5% 5%;
 }
 
