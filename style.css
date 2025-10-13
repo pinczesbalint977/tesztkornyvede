@@ -14,185 +14,167 @@ body {
 }
 
 nav {
-  background: #20412E;
-  color: white;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
-  display: flex;
-  justify-content: space-around;
+    background: #20412E;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-around;
 }
 
 .menu {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
 }
 
 .menu > li {
-  position: relative;
+    position: relative;
 }
 
 .menu > li > a {
-  display: block;
-  font-size: 13px;
-  padding: 16px 15px;
-  color: white;
-  text-decoration: none;
-  background: #20412E;
-  transition: background 0.3s;
+    display: block;
+    font-size: 13px;
+    padding: 16px 15px;
+    color: white;
+    text-decoration: none;
+    background: #20412E;
+    transition: background 0.3s;
 }
 
 .menu > li > a:hover {
-  background: #193123;
+    background: #193123;
 }
 
 /* Alap submenu */
 .submenu {
-  font-size: 13px;
-  display: none;
-  position: absolute;
-  top: 47px;
-  left: 0;
-  background: #20412E;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  min-width: 200px;
+    font-size: 13px;
+    display: none;
+    position: absolute;
+    top: 47px;
+    left: 0;
+    background: #20412E;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    min-width: 200px;
 }
 
 .submenu li {
-  position: relative;
+    position: relative;
 }
 
 .submenu li a {
-  display: block;
-  padding: 10px;
-  color: white;
-  text-decoration: none;
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
 }
 
 .submenu li a:hover {
-  background: #193123;
+    background: #193123;
 }
 
 /* Első szint hover */
 .menu > li:hover > .submenu {
-  display: block;
+    display: block;
 }
 
 /* Második szint hover */
 .submenu li:hover > .submenu {
-  display: block;
+    display: block;
 }
 
 /* Harmadik szint pozíció */
 .submenu .submenu {
-  position: absolute;
-  top: 0;       /* Pontosan a második szint tetejéhez igazítva */
-  left: 100%;   /* Jobbra nyílik */
-  background: #20412E;
-  min-width: 200px;
-  display: none;
+    position: absolute;
+    top: 0;       /* Pontosan a második szint tetejéhez igazítva */
+    left: 100%;   /* Jobbra nyílik */
+    background: #20412E;
+    min-width: 200px;
+    display: none;
 }
 
 /* Hover esetén megjelenik */
 .submenu li:hover > .submenu {
-  display: block;
+    display: block;
 }
 
 /* Hamburger alapból rejtve */
 .hamburger {
-  display: none;
-  padding: 15px;
-  font-size: 24px;
-  cursor: pointer;
+    display: none;
+    padding: 15px;
+    font-size: 24px;
+    cursor: pointer;
 }
 
 /* Mobil nézet */
 @media (max-width: 768px) {
-  .menu {
-    display: none;
-    flex-direction: column;
-    width: 100%;
-  }
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
 
-  .menu li {
-    border-top: 1px solid #20412E;
-  }
+    .menu li {
+        border-top: 1px solid #20412E;
+    }
 
-  .menu li a {
-    padding: 15px;
-    background: #20412E;
-  }
+    .menu li a {
+        padding: 15px;
+        background: #20412E;
+    }
 
-  .submenu {
-    position: static;
-    background: #222;
-  }
+    .submenu {
+        position: static;
+        background: #222;
+    }
 
-  .submenu li a {
-    padding-left: 30px;
-  }
+    .submenu li a {
+        padding-left: 30px;
+    }
 
-  .hamburger {
-    display: block;
-  }
+    .hamburger {
+        display: block;
+    }
 
-  .menu.active {
-    display: flex;
-  }
+    .menu.active {
+        display: flex;
+    }
 
-  /* Mobilon rejtve alapból */
-  .submenu {
-    display: none;
-  }
+    /* Mobilon rejtve alapból */
+    .submenu {
+        display: none;
+    }
 
-  .submenu.active {
-    display: flex;
-    flex-direction: column;
-  }
+    .submenu.active {
+        display: flex;
+        flex-direction: column;
+    }
 
-  /* Harmadik szint mobilon */
-  .submenu .submenu {
-    position: static;
-    left: 0;
-    display: none;
-  }
+    /* Harmadik szint mobilon */
+    .submenu .submenu {
+        position: static;
+        left: 0;
+        display: none;
+    }
 
-  .submenu .submenu.open {
-    display: flex;
-    flex-direction: column;
-  }
+    .submenu .submenu.open {
+        display: flex;
+        flex-direction: column;
+    }
 
-  .back {
-    padding: 10px;
-    background: #193123;
-    color: white;
-    cursor: pointer;
-  }
+    .back {
+        padding: 10px;
+        background: #193123;
+        color: white;
+        cursor: pointer;
+    }
 }
-
-.content {
-  margin-top: 60px;
-  padding: 20px;
-}
-
-/* Vissza nyíl asztali */
-.back {
-  display: none;
-}
-
-@media (max-width: 768px) {
-  .back {
-    display: block;
-  }
-}
-
-
 
 
 .logoimg{
