@@ -240,94 +240,127 @@ nav {
 }
 
 
-.about{
+.about {
+  width: 100%;
+  min-height: 40vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 3%;
+  position: relative;
+  text-align: justify;
+  flex-wrap: wrap;
+}
 
-    min-height: 40vh;
-    display: flex;
+.aboutimg {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.aboutimg a {
+  font-size: 18px;
+  color: black;
+  text-decoration: none;
+  margin-bottom: 5%;
+}
+
+.aboutszov {
+  width: 50%;
+  transform: translateX(-10%);
+}
+
+.about h2 {
+  margin-bottom: 2%;
+  text-align: center;
+}
+
+strong {
+  display: block;
+  margin: 1rem auto;
+  text-align: center;
+}
+
+.abouttext {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.name {
+  margin: 3% auto 0 auto;
+  text-align: center;
+}
+
+/* --------- Reszponzív 980px alatt --------- */
+@media screen and (max-width: 980px) {
+  .about {
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 3%;
-    position: relative;
+    text-align: center;
+    padding: 5% 3%;
+  }
+
+  .aboutszov {
+    width: 90%;
+    transform: none;
+    margin: 0 auto;
     text-align: justify;
-}
-
-
-
-.about h2{
-
-    margin-bottom: 2%;
-}
-
-strong{
-
-    transform: translateX(35%);
-    margin-top: 2%;
-}
-
-.abouttext{
-
-    width: 60%;
-    display: flex;
-    flex-direction: column;
-
-}
-
-.name{
-
-    margin-left: 40%;
-    margin-top: 3%;
-}
-
-
-
-@media screen and (max-width: 980px) {
-
-  .about{
-
-    flex-direction: column !important;
   }
 
   .aboutimg {
-    position: static; /* vagy relative */
-    margin-top: 20px; /* hogy legyen kis térköz */
-  }
-
-  .abouttext{
-
     width: 100%;
-  }
-
-  .strong{
-
-    width: 100%;
-    justify-self: center;
+    margin-top: 2rem;
+    justify-content: center;
     align-items: center;
     text-align: center;
   }
 
-  strong{
+  .aboutimg a {
+    font-size: 16px;
+  }
 
-    transform: translateX(0%);
-    margin-top: 2%;
-}
+  strong {
+    transform: none;
+    margin: 1rem auto;
+    text-align: center;
+  }
 
-  .logoimg{
+  .abouttext {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
 
-    width: 120px;
-    top: 14%;
+  .logoimg {
+    width: 100px;
+    margin: 1rem auto;
+    display: block;
   }
 }
 
-
+/* --------- További finomhangolás 550px alatt --------- */
 @media screen and (max-width: 550px) {
-
-  .logoimg{
-
+  .logoimg {
     width: 80px;
   }
 
-}
+  .aboutimg a {
+    font-size: 15px;
+  }
 
+  .about h2 {
+    font-size: 1.5rem;
+  }
+
+  .aboutszov {
+    width: 95%;
+  }
+}
 
 
 .services {
