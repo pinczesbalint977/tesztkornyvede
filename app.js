@@ -1,4 +1,4 @@
-  function toggleMenu() {
+  /*function toggleMenu() {
     document.getElementById('menu').classList.toggle('active');
   }
 
@@ -36,5 +36,27 @@ document.querySelectorAll('.submenu > li > a').forEach(link => {
       }
     }
   });
+});*/
+
+
+// Hamburger menü nyitása / zárása
+function toggleMenu() {
+  document.getElementById('menu').classList.toggle('active');
+}
+
+// Submenu toggle mobilon
+document.querySelectorAll('.menu li a').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const submenu = this.nextElementSibling;
+    
+    // Csak mobilon
+    if (window.innerWidth <= 768 && submenu && submenu.classList.contains('submenu')) {
+      e.preventDefault(); // ne navigáljon sehová
+
+      // Ha már nyitva van, zárja, ha zárva, nyissa
+      submenu.classList.toggle('active');
+    }
+  });
 });
+
 
