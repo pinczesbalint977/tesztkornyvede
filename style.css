@@ -112,34 +112,86 @@ nav {
   cursor: pointer;
 }
 
+/* Mobil nézet */
 @media (max-width: 768px) {
   .menu {
     display: none;
     flex-direction: column;
     width: 100%;
   }
+
+  .menu li {
+    border-top: 1px solid #20412E;
+  }
+
+  .menu li a {
+    padding: 15px;
+    background: #20412E;
+  }
+
+  .submenu {
+    position: static;
+    background: #222;
+  }
+
+  .submenu li a {
+    padding-left: 30px;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
   .menu.active {
     display: flex;
   }
+
+  /* Mobilon rejtve alapból */
   .submenu {
     display: none;
-    flex-direction: column;
   }
+
   .submenu.active {
     display: flex;
+    flex-direction: column;
   }
+
+  /* Harmadik szint mobilon */
   .submenu .submenu {
-    padding-left: 20px; /* második/harmadik szint */
+    position: static;
+    left: 0;
+    display: none;
   }
-  .hamburger {
-    display: block;
-    cursor: pointer;
-    padding: 15px;
-    font-size: 24px;
-    background: #20412E;
+
+  .submenu .submenu.open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .back {
+    padding: 10px;
+    background: #193123;
     color: white;
+    cursor: pointer;
   }
 }
+
+.content {
+  margin-top: 60px;
+  padding: 20px;
+}
+
+/* Vissza nyíl asztali */
+.back {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .back {
+    display: block;
+  }
+}
+
 
 
 

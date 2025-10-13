@@ -1,4 +1,4 @@
-  /*function toggleMenu() {
+  function toggleMenu() {
     document.getElementById('menu').classList.toggle('active');
   }
 
@@ -36,27 +36,5 @@ document.querySelectorAll('.submenu > li > a').forEach(link => {
       }
     }
   });
-});*/
-
-// Hamburger menü nyitása/zárása
-function toggleMenu() {
-  const menu = document.getElementById('menu');
-  menu.classList.toggle('active');
-}
-
-// Mobilos submenu toggle
-document.querySelectorAll('.menu li a').forEach(link => {
-  link.addEventListener('click', function(e) {
-    const submenu = this.nextElementSibling;
-
-    if (window.innerWidth <= 768 && submenu && submenu.classList.contains('submenu')) {
-      e.preventDefault(); // ne navigáljon
-      submenu.classList.toggle('active'); // nyit/zár
-    }
-  });
 });
-
-
-
-
 
